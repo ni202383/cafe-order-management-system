@@ -1,0 +1,48 @@
+[2m00:15:08[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/categories[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m00:15:09[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/stats/dashboard[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m00:15:09[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/inventory/warnings[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m00:15:09[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m00:15:11[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/categories[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m00:15:12[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders?status=&keyword=[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m00:15:13[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/stats/dashboard[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m00:15:18[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders?status=&keyword=[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m00:15:19[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/categories[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m00:15:20[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/stats/dashboard[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m00:15:20[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/inventory/warnings[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m00:15:20[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
